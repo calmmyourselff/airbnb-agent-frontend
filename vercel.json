@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/search.ts": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/search",
+      "destination": "/api/search.ts"
+    }
+  ]
+}
+
